@@ -97,33 +97,33 @@
         <PartDraw x="0" y="0" width="450" height="450">
             <Variant mode="AMBIENT" target="alpha" value="0" />
             <Arc centerX="225" centerY="225" width="440" height="440" startAngle="0" endAngle="15">
-                <Transform target="startAngle" value="[SECOND_MSEC] * 6 - 60" />
-                <Transform target="endAngle" value="[SECOND_MSEC] * 6 - 45" />
-                <Stroke color="#1AFFFFFF" thickness="6" cap="FLAT" />
+                <Transform target="startAngle" value="[SECOND_MILLISECOND] * 6 - 60" />
+                <Transform target="endAngle" value="[SECOND_MILLISECOND] * 6 - 45" />
+                <Stroke color="#1AFFFFFF" thickness="6" cap="BUTT" />
             </Arc>
             <Arc centerX="225" centerY="225" width="440" height="440" startAngle="0" endAngle="15">
-                <Transform target="startAngle" value="[SECOND_MSEC] * 6 - 45" />
-                <Transform target="endAngle" value="[SECOND_MSEC] * 6 - 30" />
-                <Stroke color="#38FFFFFF" thickness="6" cap="FLAT" />
+                <Transform target="startAngle" value="[SECOND_MILLISECOND] * 6 - 45" />
+                <Transform target="endAngle" value="[SECOND_MILLISECOND] * 6 - 30" />
+                <Stroke color="#38FFFFFF" thickness="6" cap="BUTT" />
             </Arc>
             <Arc centerX="225" centerY="225" width="440" height="440" startAngle="0" endAngle="12">
-                <Transform target="startAngle" value="[SECOND_MSEC] * 6 - 30" />
-                <Transform target="endAngle" value="[SECOND_MSEC] * 6 - 18" />
-                <Stroke color="#60FFFFFF" thickness="6" cap="FLAT" />
+                <Transform target="startAngle" value="[SECOND_MILLISECOND] * 6 - 30" />
+                <Transform target="endAngle" value="[SECOND_MILLISECOND] * 6 - 18" />
+                <Stroke color="#60FFFFFF" thickness="6" cap="BUTT" />
             </Arc>
             <Arc centerX="225" centerY="225" width="440" height="440" startAngle="0" endAngle="10">
-                <Transform target="startAngle" value="[SECOND_MSEC] * 6 - 18" />
-                <Transform target="endAngle" value="[SECOND_MSEC] * 6 - 8" />
-                <Stroke color="#99FFFFFF" thickness="6" cap="FLAT" />
+                <Transform target="startAngle" value="[SECOND_MILLISECOND] * 6 - 18" />
+                <Transform target="endAngle" value="[SECOND_MILLISECOND] * 6 - 8" />
+                <Stroke color="#99FFFFFF" thickness="6" cap="BUTT" />
             </Arc>
             <Arc centerX="225" centerY="225" width="440" height="440" startAngle="0" endAngle="8">
-                <Transform target="startAngle" value="[SECOND_MSEC] * 6 - 8" />
-                <Transform target="endAngle" value="[SECOND_MSEC] * 6" />
-                <Stroke color="#DDFFFFFF" thickness="6" cap="FLAT" />
+                <Transform target="startAngle" value="[SECOND_MILLISECOND] * 6 - 8" />
+                <Transform target="endAngle" value="[SECOND_MILLISECOND] * 6" />
+                <Stroke color="#DDFFFFFF" thickness="6" cap="BUTT" />
             </Arc>
             <Arc centerX="225" centerY="225" width="440" height="440" startAngle="0" endAngle="2">
-                <Transform target="startAngle" value="[SECOND_MSEC] * 6 - 2" />
-                <Transform target="endAngle" value="[SECOND_MSEC] * 6" />
+                <Transform target="startAngle" value="[SECOND_MILLISECOND] * 6 - 2" />
+                <Transform target="endAngle" value="[SECOND_MILLISECOND] * 6" />
                 <Stroke color="#FFFFFFFF" thickness="7" cap="ROUND" />
             </Arc>
         </PartDraw>
